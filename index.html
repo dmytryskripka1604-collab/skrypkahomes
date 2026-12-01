@@ -14,369 +14,371 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://skrypkahomes.com/">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#141414">
+<meta name="theme-color" content="#13233A">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["HomeAndConstructionBusiness","Organization"],"@id":"https://skrypkahomes.com/#organization","name":"Skrypka Homes","url":"https://skrypkahomes.com/","logo":"https://skrypkahomes.com/og-logo.png","image":"https://skrypkahomes.com/og.jpg","description":"Private villas from 300 m² in the Valencia province — from land to keys. Design, build and investment villas. EN · UA · RU.","address":{"@type":"PostalAddress","addressLocality":"Valencia","addressRegion":"Valencia","addressCountry":"ES"},"areaServed":{"@type":"AdministrativeArea","name":"Valencia province"},"knowsLanguage":["en","uk","ru"],"priceRange":"€€€€","sameAs":["https://instagram.com/skrypkahomes","https://www.linkedin.com/company/skrypkahomes"],"founder":{"@id":"https://skrypkahomes.com/#founder"}},{"@type":"Person","@id":"https://skrypkahomes.com/#founder","name":"Dmytro Skrypka","alternateName":["Дмитро Скрипка","Дмитрий Скрипка"],"jobTitle":"Founder","worksFor":{"@id":"https://skrypkahomes.com/#organization"},"image":"https://domriy.com/assets/founder-Dd6_H5ju.jpg","url":"https://skrypkahomes.com/#founder","sameAs":["https://www.linkedin.com/in/dmytroskrypka-valencia/","https://instagram.com/dmytro.skrypka"]}]}</script>
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/d-2/d-2-hero.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/villa-455.jpg">
 <style>
-:root{--ink:#141414;--paper:#F6F2EC;--sand:#ECE7DF;--stone:#CFC8BD;--terra:#C4622D;--terra-d:#9A4520;--muted:#5E5953;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter Tight',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+:root{
+  /* Every villa is shown as a drawing sheet with a dimension line; the dimension orange appears nowhere else */
+  --paper:#E9ECEA; --sheet:#F7F8F7; --ink:#13233A; --ink-2:#465668; --rule:#B9C2CB; --dim:#F0561D;
+  --f:'Geologica',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--f);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
 a{color:inherit}
-.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
-.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:14px;margin:0 0 28px}
-.eyebrow::before{content:"";width:40px;height:1px;background:currentColor;opacity:.6}
-.on-dark .eyebrow{color:#B9B2A7}
-h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.015em;line-height:1.02;margin:0}
-h2{font-size:clamp(42px,6.4vw,92px)}
-h2 em,h1 em{font-style:italic}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(30px,3.4vw,46px);line-height:1.08}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
 p{margin:0}
-section{padding:clamp(88px,12vw,168px) 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;font:500 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;border:1px solid transparent;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease);cursor:pointer}
-.btn-terra{background:var(--terra);color:var(--paper)}
-.btn-terra:hover{background:var(--terra-d)}
-.btn-line{border-color:rgba(246,242,236,.6);color:var(--paper)}
-.btn-line:hover{background:var(--paper);color:var(--ink)}
-.btn-ink{border-color:var(--ink);color:var(--ink)}
-.btn-ink:hover{background:var(--ink);color:var(--paper)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+section{padding:clamp(64px,8vw,112px) 0}
+section.no-top{padding-top:0}
+.tint{background:var(--sheet);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.lead{font-weight:300;font-size:20px;line-height:1.5;color:var(--ink-2);max-width:56ch}
+:focus-visible{outline:3px solid var(--dim);outline-offset:3px}
 
-/* logo */
-.logo{display:inline-flex;flex-direction:column;gap:5px;text-decoration:none;width:148px;color:inherit}
-.logo b{font-family:'Archivo',sans-serif;font-weight:800;font-size:31px;letter-spacing:-1.2px;line-height:.9}
-.logo span{display:flex;align-items:center;gap:7px}
-.logo i{flex:1;height:2px;background:var(--terra)}
-.logo small{font-family:'Archivo',sans-serif;font-weight:600;font-size:8.5px;letter-spacing:4px;margin-right:-4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:600 16px/1.2 var(--f);text-align:center;text-decoration:none;border:1.5px solid var(--ink);cursor:pointer}
+.btn-p{background:var(--ink);color:#fff}
+.btn-p:hover{background:#0A1524}
+.btn-s{background:transparent;color:var(--ink)}
+.btn-s:hover{background:var(--ink);color:#fff}
+.btn-w{background:#fff;color:var(--ink);border-color:#fff}
+.btn-w:hover{background:var(--paper)}
 
-/* header */
-header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s var(--ease),color .4s var(--ease),box-shadow .4s}
-header .bar{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
-header{color:var(--paper)}
-header.solid{background:rgba(246,242,236,.97);color:var(--ink);box-shadow:0 1px 0 rgba(20,20,20,.08)}
-nav.main{display:flex;gap:34px;font-size:14px;letter-spacing:.04em}
-nav.main a{text-decoration:none;opacity:.85}
-nav.main a:hover{opacity:1}
-.right{display:flex;align-items:center;gap:22px}
-.lang{display:flex;gap:4px;font-size:12px;letter-spacing:.12em}
-.lang button{background:none;border:0;color:inherit;font:inherit;cursor:pointer;opacity:.55;min-width:36px;min-height:40px}
-.lang button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--terra)}
-header .btn{min-height:44px;padding:0 20px;font-size:14px}
-.burger{display:none;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer;padding:10px}
-.burger span{display:block;height:1.5px;background:currentColor;margin:6px 0}
-.menu{position:fixed;inset:0;background:var(--ink);color:var(--paper);z-index:60;display:flex;flex-direction:column;padding:28px clamp(20px,4vw,56px);transform:translateY(-100%);transition:transform .6s var(--ease);visibility:hidden}
-.menu.open{transform:none;visibility:visible}
-.menu .top{display:flex;justify-content:space-between;align-items:center}
-.menu .close{background:none;border:0;color:inherit;font-size:34px;width:44px;height:44px;cursor:pointer;line-height:1}
-.menu nav{display:flex;flex-direction:column;gap:6px;margin:auto 0}
-.menu nav a{font-family:var(--serif);font-weight:300;font-size:46px;text-decoration:none;line-height:1.15}
-.menu .lang{font-size:14px}
-.menu .btn{margin-top:24px}
+header{position:sticky;top:0;z-index:20;background:rgba(233,236,234,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.hd{display:flex;align-items:center;gap:24px;min-height:68px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.logo b{font-size:21px;letter-spacing:-.01em}
+.logo span{font-size:10px;letter-spacing:.42em;margin-top:4px;color:var(--ink-2)}
+nav.main{display:flex;gap:22px;margin-left:auto}
+nav.main a{text-decoration:none;font-size:15px;color:var(--ink-2)}
+nav.main a:hover{color:var(--ink)}
+.lang{display:flex;gap:2px}
+.lang button{font:400 14px var(--f);color:var(--ink-2);background:none;border:0;padding:6px 8px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed="true"]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--ink)}
+.hd-cta{min-height:44px;padding:0 18px;font-size:15px}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:6px}
+.burger span{display:block;width:22px;height:2px;background:var(--ink)}
+.menu{position:fixed;inset:0;z-index:40;background:var(--paper);display:none;flex-direction:column}
+.menu.open{display:flex}
+.menu-top{display:flex;align-items:center;justify-content:space-between;min-height:68px;border-bottom:1px solid var(--rule)}
+.close{width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;color:var(--ink);cursor:pointer}
+.menu nav{display:flex;flex-direction:column;padding-top:16px}
+.menu nav a{text-decoration:none;font-size:24px;font-weight:600;padding:12px 0;border-bottom:1px solid var(--rule)}
 
-/* hero */
-.hero{position:relative;height:100svh;min-height:620px;color:var(--paper);overflow:hidden;padding:0}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;transform:scale(1.08);animation:kb 18s var(--ease) forwards}
-@keyframes kb{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,20,.35) 0%,rgba(20,20,20,0) 30%,rgba(20,20,20,0) 45%,rgba(20,20,20,.72) 100%)}
-.hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-top:110px;padding-bottom:clamp(40px,7vh,96px)}
-.hero .eyebrow{color:rgba(246,242,236,.85)}
-.hero h1{font-size:clamp(42px,min(8.6vw,11.5vh),138px);max-width:12ch}
-.hero .lead{font-size:clamp(16px,1.4vw,20px);max-width:46ch;margin:clamp(14px,3vh,28px) 0 clamp(20px,4vh,38px);color:rgba(246,242,236,.9)}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.cap{position:absolute;right:clamp(20px,4vw,56px);bottom:22px;z-index:2;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,242,236,.7)}
+.sheet{margin:0;background:var(--sheet);border:1px solid var(--ink);display:flex;flex-direction:column}
+.sheet .ph{padding:14px 14px 0}
+.sheet .ph img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.ph.pp{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:10px;aspect-ratio:2/1;overflow:hidden}
+.ph.pp img{height:100%;aspect-ratio:auto}
+.ph.pp .plan{object-fit:contain;background:#fff;border:1px solid var(--rule);padding:6px}
+.dim{position:relative;height:34px;margin:6px 14px 0}
+.dim::before{content:"";position:absolute;left:0;right:0;top:17px;border-top:2px solid var(--dim);transform-origin:left}
+.dim::after{content:"";position:absolute;left:0;right:0;top:9px;height:16px;border-left:2px solid var(--dim);border-right:2px solid var(--dim)}
+.dim span{position:absolute;left:50%;top:5px;transform:translateX(-50%);background:var(--sheet);padding:0 12px;font:600 17px/24px var(--f);white-space:nowrap}
+.tb{display:flex;flex-wrap:wrap;border-top:1px solid var(--ink);font-size:14px;margin-top:8px}
+.tb>*{padding:9px 14px;border-left:1px solid var(--ink)}
+.tb>:first-child{border-left:0;margin-right:auto;font-weight:600}
+.hero-sheet .dim::before{animation:draw 1.4s .3s cubic-bezier(.3,.1,.2,1) both}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.hero-sheet .dim::before{animation:none}}
 
+.hero{padding:clamp(36px,5vw,72px) 0 clamp(48px,6vw,80px)}
+.hero-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,5vw,70px);line-height:1.02;letter-spacing:-.04em}
+.hero h1 em{display:block;font-style:normal;font-weight:300;font-size:clamp(21px,2vw,27px);line-height:1.3;letter-spacing:-.01em;margin-top:18px}
+.hero .lead{margin-top:22px;font-size:18px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 
-.band{position:relative;height:clamp(360px,72vh,760px);overflow:hidden;margin:0}
-.band img{width:100%;height:100%;object-fit:cover}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:clamp(56px,7vw,96px)}
-.duo figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#222}
-.duo img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
-.duo figure:hover img{transform:scale(1.04)}
-.ill{position:absolute;right:12px;bottom:10px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(246,242,236,.75)}
-@media (max-width:700px){.duo{grid-template-columns:1fr}}
-/* statement */
-.statement{background:var(--ink);color:var(--paper);text-align:center}
-.statement h2{font-size:clamp(46px,8vw,128px);max-width:14ch;margin:0 auto}
-.statement h2 em{color:#E6B89A}
-.statement p{max-width:52ch;margin:40px auto 0;color:#B9B2A7}
+.commit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:28px;border-top:1px solid var(--ink)}
+.commit b{display:block;font-size:17px;line-height:1.3}
+.commit span{display:block;font-size:15px;color:var(--ink-2);margin-top:4px}
 
-/* products */
-.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(56px,7vw,96px)}
-.head p{color:var(--muted);max-width:44ch;justify-self:end}
-.products{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(40px,6vw,96px)}
-.product{border-top:1px solid var(--ink);padding:34px 0 52px;display:grid;grid-template-columns:90px 1fr;gap:12px}
-.product .num{font-family:var(--serif);font-size:40px;line-height:1;color:var(--terra)}
-.product h3{font-size:clamp(28px,2.6vw,38px);margin-bottom:14px}
-.product p{color:#3D3934;max-width:46ch}
-.product .tag{margin-top:16px;font-size:13px;letter-spacing:.06em;color:var(--terra-d)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:48px}
 
-/* fears */
-.fears{background:var(--sand)}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,64px)}
-.fear q{display:block;font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.2;color:var(--muted);margin-bottom:26px;quotes:"«" "»"}
-.fear .arrow{width:46px;height:1px;background:var(--terra);margin-bottom:22px}
-.fear h3{font-size:30px;margin-bottom:12px}
-.fear p{color:#3D3934}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.prod article{border-top:1px solid var(--ink);padding:24px 0 36px}
+.prod p{margin-top:10px;color:var(--ink-2);font-size:16px}
+.price{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;border:1px solid var(--ink);padding:5px 10px}
 
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink)}
-.stp{padding:34px 28px 0 0;position:relative}
-.stp .k{font-family:var(--serif);font-size:clamp(64px,7vw,104px);font-weight:300;line-height:.9;display:block;margin-bottom:22px}
-.stp:last-child .k{color:var(--terra)}
-.stp h3{font-size:28px;margin-bottom:10px}
-.stp p{color:#3D3934;font-size:16px;max-width:28ch}
+.proc-g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:start}
+.steps{list-style:none;margin:36px 0 0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:22px 0;border-top:1px solid var(--rule);counter-increment:s}
+.steps li::before{content:counter(s);width:44px;height:44px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-weight:600}
+.steps p{color:var(--ink-2);font-size:16px;margin-top:6px}
+.proc-img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:40% 50%}
 
-/* portfolio */
-.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:18px}.strip figure{margin:0;position:relative;overflow:hidden;background:var(--stone);aspect-ratio:4/3}.strip img{width:100%;height:100%;object-fit:cover}.strip figcaption{position:absolute;left:10px;bottom:8px;color:#fff;font-size:12px;text-shadow:0 1px 6px rgba(0,0,0,.6)}.band2{margin-top:18px;background:var(--ink);color:var(--paper);padding:clamp(28px,3vw,44px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.band2 h3{font-size:clamp(28px,3vw,42px);margin:0}@media(max-width:900px){.strip{grid-template-columns:repeat(5,72%);overflow-x:auto;scroll-snap-type:x mandatory}.strip figure{scroll-snap-align:start}}
-.pf{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto auto;gap:18px}
-.pf figure{margin:0;position:relative;overflow:hidden;background:var(--stone)}
-.pf figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
-.pf figure:hover img{transform:scale(1.04)}
-.pf .big{grid-row:1 / span 2;min-height:640px}
-.pf .sm{min-height:311px}
-.pf figcaption{position:absolute;left:18px;bottom:16px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--paper);text-shadow:0 1px 8px rgba(0,0,0,.4)}
-.pf .cta{background:var(--ink);color:var(--paper);padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;min-height:311px}
-.pf .cta h3{font-size:clamp(30px,3vw,42px)}
-.pf .cta a{align-self:flex-start}
-.pf .cta.wide{grid-column:1 / -1;flex-direction:row;align-items:center;min-height:0;gap:24px;flex-wrap:wrap}
+.port{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.cat{background:var(--ink);color:#fff;padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.cat h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.025em}
+.cat p{color:#C6D0DA}
+.cat .btn{align-self:flex-start}
 
-/* invest */
-.invest .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,120px);align-items:start}
-.invest ol{list-style:none;padding:0;margin:0;counter-reset:i}
-.invest li{counter-increment:i;padding:26px 0;border-top:1px solid var(--stone);display:grid;grid-template-columns:56px 1fr;font-size:19px;line-height:1.45}
-.invest .i-lead{font-size:19px;line-height:1.5;margin:22px 0 6px;max-width:34ch}.invest .i-src{font-size:13px;color:#7a736b;margin:0 0 22px}.invest .btn{margin:6px 0 14px}
-.invest li::before{content:counter(i,decimal-leading-zero);font-family:var(--serif);font-size:24px;color:var(--terra)}
+.worry-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.worry-img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:30% 50%}
+.rows{margin-top:32px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;padding:20px 0;border-top:1px solid var(--rule)}
+.row q{font-weight:600;color:var(--ink-2)}
+.row h3{font-size:18px}
+.row p{color:var(--ink-2);font-size:16px;margin-top:6px}
 
-/* founder */
-.founder{background:var(--sand)}
-.founder .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,7vw,120px);align-items:center}
-.founder .ph{aspect-ratio:4/5;overflow:hidden;background:var(--stone)}
-.founder .ph img{width:100%;height:100%;object-fit:cover}
-.founder blockquote{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(30px,3.4vw,50px);line-height:1.15}
-.founder .sig{margin-top:30px;font-size:14px;letter-spacing:.06em}
-.founder .sig b{display:block;font-weight:600;font-size:16px;letter-spacing:0}
-.founder .sig a{display:inline-block;margin-top:8px;color:var(--terra-d);text-decoration:none;border-bottom:1px solid currentColor}
-.roles{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}.roles li{border-top:1px solid var(--stone);padding-top:12px}.roles b{display:block;font-weight:600;margin-bottom:4px}.roles span{font-size:15px;color:var(--muted);line-height:1.45}@media(max-width:700px){.roles{grid-template-columns:1fr}}
-.stats{display:flex;gap:clamp(28px,4vw,64px);margin-top:44px;flex-wrap:wrap}
-.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:52px;line-height:1}
-.stats span{font-size:14px;color:var(--muted)}
-.team{margin-top:34px;font-size:14px;color:var(--muted);max-width:52ch}
+.inv{background:var(--ink);color:#fff}
+.inv .lead{color:#C6D0DA;margin-top:18px}
+.inv-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.inv h2 em{font-style:normal}
+.inv .btn{margin-top:32px}
+.note{font-size:15px;color:#C6D0DA;margin-top:14px}
+.stat{display:flex;align-items:flex-end;gap:28px}
+.stat b{display:block;font-size:clamp(56px,6vw,84px);line-height:1;letter-spacing:-.04em;font-weight:600}
+.stat span{display:block;font-size:15px;color:#C6D0DA;margin-top:6px}
+.stat .was b{color:#7F8FA2;font-weight:300}
+.src{font-size:13px;color:#93A1B2;margin-top:18px}
+.isteps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;border-top:1px solid #3A4C63}
+.isteps li{padding:16px 0;font-size:15px;color:#C6D0DA;border-bottom:1px solid #3A4C63}
 
-/* contact */
-.contact{background:var(--ink);color:var(--paper)}
-.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,120px)}
-.contact .lead{color:#B9B2A7;margin-top:26px;max-width:42ch;font-size:19px}
-.ch{margin-top:44px;display:flex;flex-direction:column}
-.ch a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-top:1px solid #34312D;text-decoration:none;font-size:18px;transition:color .3s}
-.ch a:hover{color:#E6B89A}
-.ch small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8C857B}
-form{display:flex;flex-direction:column;gap:26px}
-label{display:flex;flex-direction:column;gap:8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8C857B}
-input,textarea{background:transparent;border:0;border-bottom:1px solid #4A4640;color:var(--paper);font:400 19px var(--sans);padding:10px 0;outline:none;border-radius:0}
-input:focus,textarea:focus{border-color:var(--terra)}
+.fd-g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,64px);align-items:center}
+.fd-img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
+blockquote{margin:0;font-size:clamp(24px,2.4vw,34px);line-height:1.25;font-weight:300;letter-spacing:-.015em;max-width:30ch}
+.who{margin-top:22px;font-size:16px}
+.who a{color:var(--ink-2)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px;padding-top:24px;border-top:1px solid var(--ink)}
+.facts b{display:block;font-size:34px;line-height:1;letter-spacing:-.03em}
+.facts span{display:block;font-size:15px;color:var(--ink-2);margin-top:8px}
+.roles{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}
+.roles b{display:block;font-size:16px}
+.roles span{display:block;font-size:15px;color:var(--ink-2);margin-top:2px}
+.team{margin-top:24px;font-size:15px;font-weight:600}
+
+.ct-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.ct-g .lead{margin-top:18px}
+form{display:grid;gap:16px;background:#fff;border:1px solid var(--ink);padding:clamp(20px,3vw,32px)}
+label.f{display:grid;gap:6px;font-size:15px;font-weight:600}
+input,textarea{font:400 17px var(--f);color:var(--ink);background:#fff;border:1px solid var(--rule);padding:12px 14px;min-height:48px;width:100%}
+input:focus,textarea:focus{border-color:var(--ink);outline:2px solid var(--ink);outline-offset:0}
 textarea{min-height:110px;resize:vertical}
-form .btn{align-self:flex-start;margin-top:8px}
+.chan{list-style:none;margin:28px 0 0;padding:0}
+.chan li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--rule);font-size:16px}
+.chan li span{color:var(--ink-2)}
 
-footer{background:var(--ink);color:#8C857B;border-top:1px solid #2A2826;padding:34px 0 110px;font-size:13px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-footer .logo{color:var(--paper)}
-footer nav{display:flex;gap:22px}
-footer nav a{text-decoration:none}
-footer nav a:hover{color:var(--paper)}
+footer{border-top:1px solid var(--ink);padding:28px 0 40px;font-size:14px;color:var(--ink-2)}
+.ft{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.ft .legal{display:flex;gap:18px;margin-left:auto}
+.mbar{display:none}
 
-/* floating pill */
-.pill{position:fixed;z-index:40;right:24px;bottom:24px;display:flex;background:var(--ink);color:var(--paper);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.18);transform:translateY(140%);transition:transform .5s var(--ease)}
-.pill.show{transform:none}
-.pill a{display:flex;align-items:center;gap:8px;height:50px;padding:0 20px;text-decoration:none;font-size:14px}
-.pill a+a{border-left:1px solid #34312D}
-.pill svg{width:18px;height:18px;flex:0 0 18px}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(28px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
-.rv.in{opacity:1;transform:none}
-.rv-img img{transform:scale(1.06);transition:transform 1.8s var(--ease)}
-.rv-img.in img{transform:scale(1)}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
-@media (max-width:1000px){
-  nav.main,header .btn{display:none}
-  header .lang{display:none}
-  .burger{display:block}
-  .head,.products,.trio,.invest .grid,.founder .grid,.contact .grid{grid-template-columns:1fr}
-  .head p{justify-self:start}
-  .steps{grid-template-columns:1fr 1fr;row-gap:40px}
-  .pf{grid-template-columns:1fr}
-  .pf .big{grid-row:auto;min-height:420px}
+@media (max-width:1020px){
+  nav.main{display:none}
+  .burger{display:flex}
+  .lang{margin-left:auto}
+  .hero-g,.proc-g,.worry-g,.inv-g,.fd-g,.ct-g,.sh{grid-template-columns:minmax(0,1fr)}
+  .prod{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .commit{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .worry-img{aspect-ratio:16/9}
+  .fd-img{max-width:360px}
 }
-@media (max-width:600px){
-  body{font-size:16px}
-  .hero .ctas{flex-direction:column}
-  .hero .ctas .btn{width:100%}
-  .product{grid-template-columns:60px 1fr}
-  .steps{grid-template-columns:1fr}
-  .stp{padding-right:0}
-  .pill{left:16px;right:16px;bottom:16px;justify-content:space-between}
-  .pill a{flex:1;justify-content:center;padding:0 10px}
-  .cap{display:none}
+@media (max-width:640px){
+  body{padding-bottom:64px}
+  .hd{gap:8px}
+  .hd-cta{display:none}
+  .lang button{min-height:44px;padding:0 9px}
+  .prod,.port,.commit,.roles,.isteps{grid-template-columns:minmax(0,1fr)}
+  .row{grid-template-columns:minmax(0,1fr);gap:6px}
+  .chan li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .ctas .btn{flex:1 1 100%}
+  .hide-s{display:none}
+  .facts{gap:12px}
+  .facts b{font-size:28px}
+  .ph.pp{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);aspect-ratio:3/2}
+  .ft .legal{margin-left:0}
+  .ft .legal a{display:inline-flex;align-items:center;min-height:44px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;border-top:1px solid var(--ink);background:var(--sheet)}
+  .mbar a{display:flex;align-items:center;justify-content:center;min-height:60px;font-weight:600;text-decoration:none}
+  .mbar a:first-child{background:var(--ink);color:#fff}
 }
 </style>
 </head>
 <body>
 
 <header id="hdr">
-<div class="wrap bar">
-<a class="logo" href="#top" aria-label="Skrypka Homes"><b>SKRYPKA</b><span><i></i><small>HOMES</small></span></a>
+<div class="wrap hd">
+<a class="logo" href="#top" aria-label="Skrypka Homes"><b>SKRYPKA</b><span>HOMES</span></a>
 <nav class="main" aria-label="Main">
 <a href="#products" data-t="n1">Products</a><a href="#process" data-t="n2">Process</a><a href="#portfolio" data-t="n3">Portfolio</a><a href="#invest" data-t="n6">Invest</a><a href="#founder" data-t="n4">Founder</a><a href="#contact" data-t="n5">Contact</a>
 </nav>
-<div class="right">
 <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="uk" aria-pressed="false">UA</button><button type="button" data-l="ru" aria-pressed="false">RU</button></div>
-<a class="btn btn-terra" href="#contact" data-t="cta">Book a call</a>
+<a class="btn btn-p hd-cta" href="#contact" data-t="cta">Book a call</a>
 <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" id="burger"><span></span><span></span></button>
-</div>
 </div>
 </header>
 
 <div class="menu" id="menu" aria-hidden="true">
-<div class="top"><a class="logo" href="#top"><b>SKRYPKA</b><span><i></i><small>HOMES</small></span></a><button class="close" type="button" aria-label="Close menu" id="close">×</button></div>
-<nav>
+<div class="wrap menu-top"><a class="logo" href="#top"><b>SKRYPKA</b><span>HOMES</span></a><button class="close" type="button" aria-label="Close menu" id="close">×</button></div>
+<nav class="wrap" aria-label="Mobile">
 <a href="#products" data-t="n1">Products</a><a href="#process" data-t="n2">Process</a><a href="#portfolio" data-t="n3">Portfolio</a><a href="#invest" data-t="n6">Invest</a><a href="#founder" data-t="n4">Founder</a><a href="#contact" data-t="n5">Contact</a>
 </nav>
-<div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="uk" aria-pressed="false">UA</button><button type="button" data-l="ru" aria-pressed="false">RU</button></div>
-<a class="btn btn-terra" href="https://wa.me/34674283908" target="_blank" rel="noopener">WhatsApp</a>
 </div>
 
 <main id="top">
 
 <section class="hero" id="hero">
-<img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/d-2/d-2-hero.jpg" alt="Modern villa with a flat roof at dusk" fetchpriority="high">
-<div class="wrap">
-<p class="eyebrow" data-t="h_e">Design · Build · Invest — Valencia</p>
-<h1 data-t="h1" data-html>Villas from 300 m² near Valencia. <em>Every project under the founder's control.</em></h1>
+<div class="wrap hero-g">
+<div>
+<h1 data-t="h1" data-html>Villas from 300&nbsp;m² near Valencia. <em>Every project under the founder's control.</em></h1>
 <p class="lead" data-t="h_l">From plot to keys: design, permits, construction. A detailed estimate before we start and your project online while you are away. One contact in English, Ukrainian or Russian.</p>
-<div class="ctas"><a class="btn btn-terra" href="https://wa.me/34674283908?text=Hello!%20I%27d%20like%20to%20discuss%20a%20villa%20near%20Valencia." target="_blank" rel="noopener" data-t="h_b1">Discuss your villa</a><a class="btn btn-line" href="#products" data-t="h_b2">See all products</a></div>
+<div class="ctas"><a class="btn btn-p" href="https://wa.me/34674283908?text=Hello!%20I%27d%20like%20to%20discuss%20a%20villa%20near%20Valencia." target="_blank" rel="noopener" data-t="h_b1">Discuss your villa</a><a class="btn btn-s" href="#products" data-t="h_b2">See all products</a></div>
 </div>
-<span class="cap" data-t="cap">Design concept</span>
+<figure class="sheet hero-sheet">
+<div class="ph"><img src="img/villa-455.jpg" alt="Modern flat-roofed villa at dusk with olive trees, cypresses and a white garden wall" width="1536" height="1237" fetchpriority="high"></div>
+<div class="dim"><span>455 m²</span></div>
+<figcaption class="tb"><span data-t="cap">Design concept</span><span data-t="g1">Two storeys, roof terrace</span><span class="hide-s" data-t="g2">Designed for its plot</span></figcaption>
+</figure>
+</div>
 </section>
 
-<figure class="band rv-img rv"><img src="img/pool.jpg" alt="Infinity pool of a modern villa above the Mediterranean at sunset" loading="lazy"></figure>
-<section class="statement on-dark">
 <div class="wrap">
-<h2 class="rv" data-t="s_t" data-html>Not square metres. <em>A way of living.</em></h2>
-<p class="rv" data-t="s_p">A villa in Spain is mornings by the pool, evenings on the terrace and a home your family grows into. We take the land, the permits and the builders off your hands — so the only thing left for you is to live there.</p>
-<div class="duo"><figure class="rv-img rv"><img src="img/breakfast.jpg" alt="Family breakfast on a villa terrace with sea view" loading="lazy"></figure><figure class="rv-img rv"><img src="img/evening.jpg" alt="Couple on a villa terrace at dusk looking at the sea" loading="lazy"></figure></div>
+<div class="commit">
+<div><b data-t="k1t">Estimate before we start</b><span data-t="k1">Every line priced before work begins</span></div>
+<div><b data-t="k2t">Your project online</b><span data-t="k2">Weekly photo and video reports</span></div>
+<div><b data-t="k3t">Up to 5 projects at a time</b><span data-t="k3">So the founder sees every site</span></div>
+<div><b data-t="k4t">One contact</b><span data-t="k4">English, Ukrainian or Russian</span></div>
 </div>
-</section>
+</div>
 
 <section id="products">
 <div class="wrap">
-<div class="head"><div><p class="eyebrow" data-t="p_e">All our products</p><h2 class="rv" data-t="p_t">Everything you need, in one place.</h2></div><p class="rv" data-t="p_l">Take one service or the whole path. Each step is led by one person who speaks your language.</p></div>
-<div class="products">
-<article class="product rv"><span class="num">01</span><div><h3 data-t="p1t">Land selection & check</h3><p data-t="p1">We find a plot and check what can legally be built on it — before you buy.</p></div></article>
-<article class="product rv"><span class="num">02</span><div><h3 data-t="p2t">Architectural project</h3><p data-t="p2">Concept by our team; a licensed Spanish architect signs and files the project.</p><p class="tag" data-t="p2g">From €35/m² · 6–8 weeks</p></div></article>
-<article class="product rv"><span class="num">03</span><div><h3 data-t="p3t">Permits & paperwork</h3><p data-t="p3">Licences, town hall, notaries — we run it, translate and explain every step.</p></div></article>
-<article class="product rv"><span class="num">04</span><div><h3 data-t="p4t">Turnkey construction</h3><p data-t="p4">We select and manage Spanish contractors and build turnkey — including the pool and landscaping.</p></div></article>
-<article class="product rv"><span class="num">05</span><div><h3 data-t="p5t">Remote project management</h3><p data-t="p5">Weekly photo and video reports, schedule and budget control, one person to call.</p></div></article>
-<article class="product rv"><span class="num">06</span><div><h3 data-t="p6t">Investment villas</h3><p data-t="p6">Villas built for sale or rental, with numbers calculated before the first euro is spent.</p></div></article>
+<div class="sh"><h2 data-t="p_t">Everything you need, in one place.</h2><p class="lead" data-t="p_l">Take one service or the whole path. Each step is led by one person who speaks your language.</p></div>
+<div class="prod">
+<article><h3 data-t="p1t">Land selection &amp; check</h3><p data-t="p1">We find a plot and check what can legally be built on it — before you buy.</p></article>
+<article><h3 data-t="p2t">Architectural project</h3><p data-t="p2">Concept by our team; a licensed Spanish architect signs and files the project.</p><span class="price" data-t="p2g">From €35/m² · 6–8 weeks</span></article>
+<article><h3 data-t="p3t">Permits &amp; paperwork</h3><p data-t="p3">Licences, town hall, notaries — we run it, translate and explain every step.</p></article>
+<article><h3 data-t="p4t">Turnkey construction</h3><p data-t="p4">We select and manage Spanish contractors and build turnkey — including the pool and landscaping.</p></article>
+<article><h3 data-t="p5t">Remote project management</h3><p data-t="p5">Weekly photo and video reports, schedule and budget control, one person to call.</p></article>
+<article><h3 data-t="p6t">Investment villas</h3><p data-t="p6">Villas built for sale or rental, with numbers calculated before the first euro is spent.</p></article>
 </div>
 </div>
 </section>
 
-<section class="fears">
-<div class="wrap">
-<div class="head"><div><p class="eyebrow" data-t="f_e">Building abroad</p><h2 class="rv" data-t="f_t">Three fears. We take them off the table.</h2></div></div>
-<div class="trio">
-<div class="fear rv"><q data-t="f1q">Foreign language, foreign rules</q><div class="arrow"></div><h3 data-t="f1t">Permits and translation are on us</h3><p data-t="f1">We run the licences and the town hall and explain each document in your language.</p></div>
-<div class="fear rv"><q data-t="f2q">Contractors will let me down</q><div class="arrow"></div><h3 data-t="f2t">One team, one responsibility</h3><p data-t="f2">Design and construction are led together, so nobody passes the blame between architect and builder.</p></div>
-<div class="fear rv"><q data-t="f3q">I can't control it from abroad</q><div class="arrow"></div><h3 data-t="f3t">You see the site without being there</h3><p data-t="f3">Weekly reports, a clear schedule and budget, and one person who always answers.</p></div>
-</div>
-</div>
-</section>
-
-<section id="process">
-<div class="wrap">
-<div class="head"><div><p class="eyebrow" data-t="r_e">How we work</p><h2 class="rv" data-t="r_t">From land to keys. One team.</h2></div></div>
-<div class="steps">
-<div class="stp rv"><span class="k">01</span><h3 data-t="r1t">Land</h3><p data-t="r1">Plot search, legal and technical check, first estimate.</p></div>
-<div class="stp rv"><span class="k">02</span><h3 data-t="r2t">Design</h3><p data-t="r2">Concept, layouts, renders, full project and building permit.</p></div>
-<div class="stp rv"><span class="k">03</span><h3 data-t="r3t">Build</h3><p data-t="r3">Construction with Spanish contractors, fixed schedule, weekly reports.</p></div>
-<div class="stp rv"><span class="k">04</span><h3 data-t="r4t">Keys</h3><p data-t="r4">Handover, documents and support after you move in.</p></div>
-</div>
-<div class="duo"><figure class="rv-img rv"><img src="img/architect.jpg" alt="Architect reviewing villa plans on site" loading="lazy"></figure><figure class="rv-img rv"><img src="img/keys.jpg" alt="Keys handed over at the door of a new villa" loading="lazy"></figure></div>
-</div>
-</section>
-
-<section id="portfolio" style="padding-top:0">
-<div class="wrap">
-<div class="head"><div><p class="eyebrow" data-t="w_e">Portfolio</p><h2 class="rv" data-t="w_t">Architecture we design.</h2></div><p class="rv" data-t="w_l">Concepts by our architects. Every villa is designed for its plot, its views and its family.</p></div>
-<div class="pf">
-<figure class="big rv-img rv"><img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/kt-415/kt-415-proekt-budynku-hero.jpg" alt="Three-storey white villa, 496 m²" loading="lazy"><figcaption><span data-t="cap">Design concept</span> · 496 m²</figcaption></figure>
-<figure class="sm rv-img rv"><img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/d-6/d-6-hero.jpg" alt="Single-storey villa with stone facade, 424 m²" loading="lazy"><figcaption><span data-t="cap">Design concept</span> · 424 m²</figcaption></figure>
-<figure class="sm rv-img rv"><img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/kt-260/kt-260-proekt-budynku-hero.jpg" alt="Modern villa with pool and terrace, 378 m²" loading="lazy"><figcaption><span data-t="cap">Design concept</span> · 378 m²</figcaption></figure>
-</div>
-<div class="strip">
-<figure class="rv"><img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/d-2/d-2-hero.jpg" alt="Villa concept, 455 m²" loading="lazy"><figcaption><span data-t="cap">Design concept</span> · 455 m²</figcaption></figure>
-<figure class="rv"><img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/kt-701/kt-701-proekt-budynku-hero.jpg" alt="Villa concept, 692 m²" loading="lazy"><figcaption><span data-t="cap">Design concept</span> · 692 m²</figcaption></figure>
-<figure class="rv"><img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/d-5/d-5-hero.jpg" alt="Villa concept, 382 m²" loading="lazy"><figcaption><span data-t="cap">Design concept</span> · 382 m²</figcaption></figure>
-<figure class="rv"><img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/d-16/d-16-p2.jpg" alt="Villa concept, 315 m²" loading="lazy"><figcaption><span data-t="cap">Design concept</span> · 315 m²</figcaption></figure>
-<figure class="rv"><img src="https://beyympoctusbojkebwrk.supabase.co/storage/v1/object/public/project-images/kt-306/kt-306-proekt-budynku-hero.jpg" alt="Villa concept, 305 m²" loading="lazy"><figcaption><span data-t="cap">Design concept</span> · 305 m²</figcaption></figure>
-</div>
-<div class="cta wide rv band2"><h3 data-t="w_c">Your villa — designed for your plot.</h3><a class="btn btn-line" href="https://wa.me/34674283908?text=Hello!%20Please%20send%20me%20your%20villa%20catalogue." target="_blank" rel="noopener" data-t="w_m">Get the villa catalogue on WhatsApp</a></div>
-</div>
-</section>
-
-<section class="invest" id="invest" style="background:var(--paper)">
-<div class="wrap grid">
-<div><p class="eyebrow" data-t="i_e">Invest</p><h2 class="rv" data-t="i_t" data-html>Build, <em>don't just buy.</em></h2>
-<p class="rv i-lead" data-t="i_l">Ready-made new homes in Valencia are scarce: 189 for sale in the city today, against 784 in 2019. A villa you build is an asset you control from the plot onwards.</p>
-<p class="rv i-src" data-t="i_s">Source: UPV Observatory via Idealista, November 2026.</p>
-<a class="btn btn-terra rv" href="https://wa.me/34674283908?text=Investment%20villa%20%E2%80%94%20Skrypka%20Homes" target="_blank" rel="noopener" data-t="i_b">Discuss an investment villa</a>
-<p class="rv i-src" data-t="i_n">We don't promise returns. We show the calculation and every assumption behind it.</p></div>
-<ol>
-<li class="rv" data-t="i1">Plot. We check zoning, buildability and access before you buy.</li>
-<li class="rv" data-t="i2">Numbers. Build budget and target price for sale or rental, before the first euro is spent.</li>
-<li class="rv" data-t="i3">Build. Under the founder's control, with progress online while you are abroad.</li>
-<li class="rv" data-t="i4">Exit. Sell, rent or move in: we prepare the villa for the scenario you choose.</li>
+<section id="process" class="tint">
+<div class="wrap proc-g">
+<div>
+<h2 data-t="r_t">From land to keys. One team.</h2>
+<ol class="steps">
+<li><div><h3 data-t="r1t">Land</h3><p data-t="r1">Plot search, legal and technical check, first estimate.</p></div></li>
+<li><div><h3 data-t="r2t">Design</h3><p data-t="r2">Concept, layouts, renders, full project and building permit.</p></div></li>
+<li><div><h3 data-t="r3t">Build</h3><p data-t="r3">Construction with Spanish contractors, fixed schedule, weekly reports.</p></div></li>
+<li><div><h3 data-t="r4t">Keys</h3><p data-t="r4">Handover, documents and support after you move in.</p></div></li>
 </ol>
 </div>
-</section>
-
-<section class="founder" id="founder">
-<div class="wrap grid">
-<div class="ph rv-img rv"><img src="https://domriy.com/assets/founder-Dd6_H5ju.jpg" alt="Dmytro Skrypka (Дмитро Скрипка, Дмитрий Скрипка), founder of Skrypka Homes" loading="lazy"></div>
-<div>
-<p class="eyebrow" data-t="o_e">Who leads your project</p>
-<blockquote class="rv" data-t="o_q">“I've been in construction since 2003, and since 2005 — only private homes. In Valencia I build the way I would for my own family.”</blockquote>
-<p class="sig rv"><b data-t="o_n">Dmytro Skrypka</b><span data-t="o_r">Founder, Skrypka Homes</span><br><a href="https://www.linkedin.com/in/dmytroskrypka-valencia/" target="_blank" rel="noopener me">LinkedIn ↗</a></p>
-<div class="stats rv"><div><b>2003</b><span data-t="o_s1">in construction since</span></div><div><b>50+</b><span data-t="o_s2">objects built</span></div><div><b>2005</b><span data-t="o_s3">private homes only</span></div></div>
-<ul class="roles rv"><li><b data-t="o_r1">Founder</b><span data-t="o_r1d">Personally controls every project: budget, quality, deadlines.</span></li><li><b data-t="o_r2">Licensed Spanish architect</b><span data-t="o_r2d">Signs the project and obtains the building licence.</span></li><li><b data-t="o_r3">Technical architect on site</b><span data-t="o_r3d">Checks the works at every stage, as Spanish law requires.</span></li><li><b data-t="o_r4">Construction team</b><span data-t="o_r4d">Builds to the approved project and estimate.</span></li></ul>
-<p class="team rv" data-t="o_t">No more than 5 projects at a time, so every client gets the founder's attention.</p>
-</div>
+<img class="proc-img" src="img/architect.jpg" alt="Architect reviewing villa plans on site, villa and pool under construction behind" loading="lazy">
 </div>
 </section>
 
-<section class="contact on-dark" id="contact">
-<div class="wrap grid">
-<div>
-<p class="eyebrow" data-t="c_e">Contact</p>
-<h2 class="rv" data-t="c_t">Tell us about your villa.</h2>
-<p class="lead rv" data-t="c_l">A 20-minute call: your plot or idea, budget and timeline. In English, Ukrainian or Russian.</p>
-<div class="ch">
-<a href="https://wa.me/34674283908" target="_blank" rel="noopener"><span>+34 674 283 908</span><small>WhatsApp</small></a>
-<a href="mailto:hello@skrypkahomes.com"><span>hello@skrypkahomes.com</span><small>Email</small></a>
-<a href="https://instagram.com/skrypkahomes" target="_blank" rel="noopener"><span>@skrypkahomes</span><small>Instagram</small></a>
-<a href="https://www.google.com/maps/search/?api=1&query=Calle+de+Joan+Verdeguer+6,+46024+Valencia" target="_blank" rel="noopener"><span>Calle de Joan Verdeguer 6, 46024 Valencia</span><small data-t="c_a">Office</small></a>
+<section id="portfolio">
+<div class="wrap">
+<div class="sh"><h2 data-t="w_t">Architecture we design.</h2><p class="lead" data-t="w_l">Concepts by our architects. Every villa is designed for its plot, its views and its family.</p></div>
+<div class="port">
+<figure class="sheet">
+<div class="ph pp"><img src="img/villa-692.jpg" alt="Two-storey villa with tiled roof and glazed terrace in a Mediterranean garden, 692 m²" loading="lazy"><img class="plan" src="img/plan-692.jpg" alt="Ground floor plan, 692 m² villa" loading="lazy"></div>
+<div class="dim"><span>692 m²</span></div>
+<figcaption class="tb"><span data-t="cap">Design concept</span><span data-t="g3">Two storeys, indoor pool</span></figcaption>
+</figure>
+<figure class="sheet">
+<div class="ph pp"><img src="img/villa-496.jpg" alt="White villa with timber-clad volumes behind a white garden wall, 496 m²" loading="lazy"><img class="plan" src="img/plan-496.jpg" alt="Ground floor plan, 496 m² villa" loading="lazy"></div>
+<div class="dim"><span>496 m²</span></div>
+<figcaption class="tb"><span data-t="cap">Design concept</span><span data-t="g4">Three levels, pool and spa</span></figcaption>
+</figure>
+<figure class="sheet">
+<div class="ph pp"><img src="img/villa-424.jpg" alt="Single-storey villa with stone facade and carport at dusk, 424 m²" loading="lazy"><img class="plan" src="img/plan-424.jpg" alt="Ground floor plan, 424 m² villa" loading="lazy"></div>
+<div class="dim"><span>424 m²</span></div>
+<figcaption class="tb"><span data-t="cap">Design concept</span><span data-t="g5">Single storey, stone facade</span></figcaption>
+</figure>
+<div class="cat">
+<h3 data-t="w_c">Your villa — designed for your plot.</h3>
+<p data-t="w_cp">Eight concepts from 305 to 692 m², with plans and areas. We send the catalogue on WhatsApp.</p>
+<a class="btn btn-w" href="https://wa.me/34674283908?text=Hello!%20Please%20send%20me%20your%20villa%20catalogue." target="_blank" rel="noopener" data-t="w_m">Get the villa catalogue on WhatsApp</a>
 </div>
+</div>
+</div>
+</section>
+
+<section class="no-top">
+<div class="wrap worry-g">
+<img class="worry-img" src="img/pool.jpg" alt="Infinity pool of a modern villa above the Mediterranean at sunset" loading="lazy">
+<div>
+<h2 data-t="f_t">Three fears. We take them off the table.</h2>
+<div class="rows">
+<div class="row"><q data-t="f1q">Foreign language, foreign rules</q><div><h3 data-t="f1t">Permits and translation are on us</h3><p data-t="f1">We run the licences and the town hall and explain each document in your language.</p></div></div>
+<div class="row"><q data-t="f2q">Contractors will let me down</q><div><h3 data-t="f2t">One team, one responsibility</h3><p data-t="f2">Design and construction are led together, so nobody passes the blame between architect and builder.</p></div></div>
+<div class="row"><q data-t="f3q">I can't control it from abroad</q><div><h3 data-t="f3t">You see the site without being there</h3><p data-t="f3">Weekly reports, a clear schedule and budget, and one person who always answers.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="invest" class="inv">
+<div class="wrap inv-g">
+<div>
+<h2 data-t="i_t" data-html>Build, <em>don't just buy.</em></h2>
+<p class="lead" data-t="i_l">Ready-made new homes in Valencia are scarce: 189 for sale in the city today, against 784 in 2019. A villa you build is an asset you control from the plot onwards.</p>
+<a class="btn btn-w" href="https://wa.me/34674283908?text=Investment%20villa%20%E2%80%94%20Skrypka%20Homes" target="_blank" rel="noopener" data-t="i_b">Discuss an investment villa</a>
+<p class="note" data-t="i_n">We don't promise returns. We show the calculation and every assumption behind it.</p>
+</div>
+<div>
+<div class="stat"><div><b>189</b><span data-t="st1">new homes for sale in Valencia today</span></div><div class="was"><b>784</b><span data-t="st2">in 2019</span></div></div>
+<p class="src" data-t="i_s">Source: UPV Observatory via Idealista, November 2026.</p>
+<ol class="isteps">
+<li data-t="i1">Plot. We check zoning, buildability and access before you buy.</li>
+<li data-t="i2">Numbers. Build budget and target price for sale or rental, before the first euro is spent.</li>
+<li data-t="i3">Build. Under the founder's control, with progress online while you are abroad.</li>
+<li data-t="i4">Exit. Sell, rent or move in: we prepare the villa for the scenario you choose.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section id="founder">
+<div class="wrap fd-g">
+<img class="fd-img" src="img/founder.jpg" alt="Dmytro Skrypka (Дмитро Скрипка, Дмитрий Скрипка), founder of Skrypka Homes" loading="lazy">
+<div>
+<blockquote data-t="o_q">“I've been in construction since 2003, and since 2005 — only private homes. In Valencia I build the way I would for my own family.”</blockquote>
+<p class="who"><b data-t="o_n">Dmytro Skrypka</b>, <span data-t="o_r">Founder, Skrypka Homes</span>. <a href="https://www.linkedin.com/in/dmytroskrypka-valencia/" target="_blank" rel="noopener me">LinkedIn</a></p>
+<div class="facts"><div><b>2003</b><span data-t="o_s1">in construction since</span></div><div><b>50+</b><span data-t="o_s2">objects built</span></div><div><b>2005</b><span data-t="o_s3">private homes only</span></div></div>
+<ul class="roles">
+<li><b data-t="o_r1">Founder</b><span data-t="o_r1d">Personally controls every project: budget, quality, deadlines.</span></li>
+<li><b data-t="o_r2">Licensed Spanish architect</b><span data-t="o_r2d">Signs the project and obtains the building licence.</span></li>
+<li><b data-t="o_r3">Technical architect on site</b><span data-t="o_r3d">Checks the works at every stage, as Spanish law requires.</span></li>
+<li><b data-t="o_r4">Construction team</b><span data-t="o_r4d">Builds to the approved project and estimate.</span></li>
+</ul>
+<p class="team" data-t="o_t">No more than 5 projects at a time, so every client gets the founder's attention.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="tint">
+<div class="wrap ct-g">
+<div>
+<h2 data-t="c_t">Tell us about your villa.</h2>
+<p class="lead" data-t="c_l">A 20-minute call: your plot or idea, budget and timeline. In English, Ukrainian or Russian.</p>
+<ul class="chan">
+<li><span>WhatsApp</span><a href="https://wa.me/34674283908" target="_blank" rel="noopener">+34 674 283 908</a></li>
+<li><span>Email</span><a href="mailto:hello@skrypkahomes.com">hello@skrypkahomes.com</a></li>
+<li><span>Instagram</span><a href="https://instagram.com/skrypkahomes" target="_blank" rel="noopener">@skrypkahomes</a></li>
+<li><span data-t="c_a">Office</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+de+Joan+Verdeguer+6,+46024+Valencia" target="_blank" rel="noopener">Calle de Joan Verdeguer 6, 46024 Valencia</a></li>
+</ul>
 </div>
 <form id="f" novalidate>
-<label><span data-t="c_f1">Name</span><input name="n" autocomplete="name" required></label>
-<label><span data-t="c_f2">Phone or WhatsApp</span><input name="p" autocomplete="tel" inputmode="tel" required></label>
-<label><span data-t="c_f3">Your plot or idea</span><textarea name="m"></textarea></label>
-<button class="btn btn-terra" type="submit" data-t="c_b">Send via WhatsApp</button>
+<label class="f" for="fn"><span data-t="c_f1">Name</span><input id="fn" name="n" autocomplete="name" required></label>
+<label class="f" for="fp"><span data-t="c_f2">Phone or WhatsApp</span><input id="fp" name="p" type="tel" autocomplete="tel" inputmode="tel" required></label>
+<label class="f" for="fm"><span data-t="c_f3">Your plot or idea</span><textarea id="fm" name="m"></textarea></label>
+<button class="btn btn-p" type="submit" data-t="c_b">Send via WhatsApp</button>
 </form>
 </div>
 </section>
@@ -384,23 +386,22 @@ footer nav a:hover{color:var(--paper)}
 </main>
 
 <footer>
-<div class="wrap">
-<a class="logo" href="#top"><b>SKRYPKA</b><span><i></i><small>HOMES</small></span></a>
-<nav><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav>
-<span>© 2026 Skrypka Homes · Valencia</span>
+<div class="wrap ft">
+<a class="logo" href="#top" aria-label="Skrypka Homes, back to top"><b>SKRYPKA</b><span>HOMES</span></a>
+<span>© 2026 Skrypka Homes, Valencia</span>
+<nav class="legal" aria-label="Legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav>
 </div>
 </footer>
 
-<div class="pill" id="pill">
-<a href="https://wa.me/34674283908" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c.3 2.6 3 5.4 5.6 5.8l1-1.2 2 .9c-.3 1.4-1.4 2-2.7 1.8C11 15.2 8.6 12.7 8 9.9c-.2-1.2.5-2.3 1.8-2.6l.9 2z"/></svg><span>WhatsApp</span></a>
-<a href="tel:+34674283908" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-t="pl2">Call</span></a>
-<a href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg><span data-t="pl3">Contact</span></a>
+<div class="mbar">
+<a href="https://wa.me/34674283908" target="_blank" rel="noopener">WhatsApp</a>
+<a href="#contact" data-t="cta">Book a call</a>
 </div>
 
 <script>
 var T={
-uk:{n1:"Продукти",n2:"Процес",n3:"Портфоліо",n4:"Засновник",n5:"Контакт",cta:"Записатися на дзвінок",
-h_e:"Проєктуємо · Будуємо · Інвестуємо — Валенсія",h1:"Вілли від 300 м² під Валенсією. <em>Кожен проєкт — під контролем засновника.</em>",h_l:"Від ділянки до ключів: проєкт, дозволи, будівництво. Детальний кошторис до старту й об\u2019єкт онлайн, поки ви не поруч. Один контакт українською, англійською чи російською.",h_b1:"Обговорити віллу",h_b2:"Усі продукти",cap:"Концепція",
+uk:{g1:"Два поверхи, тераса на даху",g2:"Під свою ділянку",g3:"Два поверхи, критий басейн",g4:"Три рівні, басейн і SPA",g5:"Один поверх, кам\u2019яний фасад",k1t:"Кошторис до старту",k1:"Кожна позиція порахована до початку робіт",k2t:"Об\u2019єкт онлайн",k2:"Щотижневі фото- й відеозвіти",k3t:"До 5 проєктів одночасно",k3:"Тож засновник бачить кожен об\u2019єкт",k4t:"Один контакт",k4:"Українська, англійська чи російська",w_cp:"Вісім концепцій від 305 до 692 м² з планами й площами. Надсилаємо каталог у WhatsApp.",st1:"новобудов у продажу у Валенсії зараз",st2:"у 2019 році",n1:"Продукти",n2:"Процес",n3:"Портфоліо",n4:"Засновник",n5:"Контакт",cta:"Записатися на дзвінок",
+h_e:"Проєктуємо · Будуємо · Інвестуємо — Валенсія",h1:"Вілли від 300\u00a0м² під Валенсією. <em>Кожен проєкт — під контролем засновника.</em>",h_l:"Від ділянки до ключів: проєкт, дозволи, будівництво. Детальний кошторис до старту й об\u2019єкт онлайн, поки ви не поруч. Один контакт українською, англійською чи російською.",h_b1:"Обговорити віллу",h_b2:"Усі продукти",cap:"Концепція",
 s_t:"Не квадратні метри. <em>Спосіб життя.</em>",s_p:"Вілла в Іспанії — це ранки біля басейну, вечори на терасі й дім, у якому росте ваша родина. Ділянку, дозволи й будівельників ми беремо на себе — вам лишається тільки жити.",
 p_e:"Усі наші продукти",p_t:"Усе, що потрібно, в одному місці.",p_l:"Беріть одну послугу або весь шлях. Кожен крок веде одна людина, яка говорить вашою мовою.",
 p1t:"Підбір і перевірка ділянки",p1:"Знаходимо ділянку й перевіряємо, що на ній можна законно збудувати, — ще до покупки.",p2t:"Архітектурний проєкт",p2:"Концепцію робить наша команда; ліцензований іспанський архітектор підписує й подає проєкт.",p2g:"Від 35 €/м² · 6–8 тижнів",p3t:"Дозволи й документи",p3:"Ліцензії, мерія, нотаріуси — ведемо, перекладаємо й пояснюємо кожен крок.",p4t:"Будівництво під ключ",p4:"Підбираємо іспанських підрядників, керуємо ними й будуємо під ключ — разом із басейном і ландшафтом.",p5t:"Ведення об'єкта на відстані",p5:"Щотижневі фото- й відеозвіти, контроль графіка й бюджету, одна людина на зв'язку.",p6t:"Інвестиційні вілли",p6:"Вілли під продаж чи оренду з цифрами, порахованими до першого витраченого євро.",
@@ -410,8 +411,8 @@ w_e:"Портфоліо",w_t:"Архітектура, яку ми проєкту
 i_e:"Інвестиції",i_t:"Будуйте, <em>а не просто купуйте.</em>",i1:"Ділянка. Перевіряємо зонування, що і скільки можна збудувати, і під\u2019їзд — до покупки.",i2:"Цифри. Кошторис будівництва і цільова ціна продажу чи оренди — до першого витраченого євро.",i3:"Будівництво. Під контролем засновника, хід робіт онлайн, поки ви за кордоном.",i4:"Вихід. Продати, здати чи жити самим — готуємо віллу під обраний сценарій.",i_l:"Готових новобудов у Валенсії мало: зараз у місті 189 у продажу, у 2019 році було 784. Вілла, яку ви будуєте, — актив під вашим контролем від ділянки.",i_s:"Джерело: Обсерваторія UPV через Idealista, листопад 2026.",i_b:"Обговорити інвестиційну віллу",i_n:"Ми не обіцяємо дохідність. Показуємо розрахунок і всі припущення в ньому.",n6:"Інвестиції",
 o_q:"«Я в будівництві з 2003 року, з 2005-го — лише приватні будинки. У Валенсії будую так, як будував би для своєї родини.»",o_n:"Дмитро Скрипка",o_r:"Засновник Skrypka Homes",o_s1:"у будівництві з",o_s2:"збудованих об'єктів",o_s3:"лише приватні будинки",o_e:"Хто веде ваш проєкт",o_r1:"Засновник",o_r1d:"Особисто контролює кожен проєкт: бюджет, якість, терміни.",o_r2:"Ліцензований іспанський архітектор",o_r2d:"Підписує проєкт і отримує дозвіл на будівництво.",o_r3:"Технічний архітектор на об\u2019єкті",o_r3d:"Перевіряє роботи на кожному етапі, як вимагає іспанський закон.",o_r4:"Будівельна команда",o_r4d:"Будує за затвердженим проєктом і кошторисом.",w_m:"Отримати каталог вілл у WhatsApp",o_t:"Не більше 5 проєктів одночасно, тож кожен клієнт отримує увагу засновника.",
 c_e:"Контакт",c_t:"Розкажіть про свою віллу.",c_l:"Дзвінок на 20 хвилин: ваша ділянка чи ідея, бюджет і терміни. Українською, російською чи англійською.",c_a:"Офіс",c_f1:"Ім'я",c_f2:"Телефон або WhatsApp",c_f3:"Ваша ділянка чи ідея",c_b:"Надіслати у WhatsApp",pl2:"Дзвінок",pl3:"Контакт"},
-ru:{n1:"Продукты",n2:"Процесс",n3:"Портфолио",n4:"Основатель",n5:"Контакт",cta:"Записаться на звонок",
-h_e:"Проектируем · Строим · Инвестируем — Валенсия",h1:"Виллы от 300 м² под Валенсией. <em>Каждый проект — под контролем основателя.</em>",h_l:"От участка до ключей: проект, разрешения, стройка. Детальная смета до старта и объект онлайн, пока вас нет рядом. Один контакт на русском, украинском или английском.",h_b1:"Обсудить виллу",h_b2:"Все продукты",cap:"Концепция",
+ru:{g1:"Два этажа, терраса на крыше",g2:"Под свой участок",g3:"Два этажа, крытый бассейн",g4:"Три уровня, бассейн и SPA",g5:"Один этаж, каменный фасад",k1t:"Смета до старта",k1:"Каждая позиция посчитана до начала работ",k2t:"Объект онлайн",k2:"Еженедельные фото- и видеоотчёты",k3t:"До 5 проектов одновременно",k3:"Поэтому основатель видит каждый объект",k4t:"Один контакт",k4:"Русский, украинский или английский",w_cp:"Восемь концепций от 305 до 692 м² с планами и площадями. Отправляем каталог в WhatsApp.",st1:"новостроек в продаже в Валенсии сейчас",st2:"в 2019 году",n1:"Продукты",n2:"Процесс",n3:"Портфолио",n4:"Основатель",n5:"Контакт",cta:"Записаться на звонок",
+h_e:"Проектируем · Строим · Инвестируем — Валенсия",h1:"Виллы от 300\u00a0м² под Валенсией. <em>Каждый проект — под контролем основателя.</em>",h_l:"От участка до ключей: проект, разрешения, стройка. Детальная смета до старта и объект онлайн, пока вас нет рядом. Один контакт на русском, украинском или английском.",h_b1:"Обсудить виллу",h_b2:"Все продукты",cap:"Концепция",
 s_t:"Не квадратные метры. <em>Образ жизни.</em>",s_p:"Вилла в Испании — это утро у бассейна, вечера на террасе и дом, в котором растёт ваша семья. Участок, разрешения и строителей мы берём на себя — вам остаётся только жить.",
 p_e:"Все наши продукты",p_t:"Всё, что нужно, в одном месте.",p_l:"Берите одну услугу или весь путь. Каждый шаг ведёт один человек, который говорит на вашем языке.",
 p1t:"Подбор и проверка участка",p1:"Находим участок и проверяем, что на нём можно законно построить, — ещё до покупки.",p2t:"Архитектурный проект",p2:"Концепцию делает наша команда; лицензированный испанский архитектор подписывает и подаёт проект.",p2g:"От 35 €/м² · 6–8 недель",p3t:"Разрешения и документы",p3:"Лицензии, мэрия, нотариусы — ведём, переводим и объясняем каждый шаг.",p4t:"Строительство под ключ",p4:"Подбираем испанских подрядчиков, управляем ими и строим под ключ — вместе с бассейном и ландшафтом.",p5t:"Ведение объекта на расстоянии",p5:"Еженедельные фото- и видеоотчёты, контроль графика и бюджета, один человек на связи.",p6t:"Инвестиционные виллы",p6:"Виллы под продажу или аренду с цифрами, посчитанными до первого потраченного евро.",
@@ -423,21 +424,13 @@ o_q:"«Я в строительстве с 2003 года, с 2005-го — то�
 c_e:"Контакт",c_t:"Расскажите о своей вилле.",c_l:"Звонок на 20 минут: ваш участок или идея, бюджет и сроки. На русском, украинском или английском.",c_a:"Офис",c_f1:"Имя",c_f2:"Телефон или WhatsApp",c_f3:"Ваш участок или идея",c_b:"Отправить в WhatsApp",pl2:"Звонок",pl3:"Контакт"}
 };
 var EN={};document.querySelectorAll('[data-t]').forEach(function(e){var k=e.dataset.t;if(!(k in EN))EN[k]=e.hasAttribute('data-html')?e.innerHTML:e.textContent;});
-var cur='en';
-function setL(l){cur=l;var d=l==='en'?EN:T[l];document.querySelectorAll('[data-t]').forEach(function(e){var v=d[e.dataset.t];if(v==null)return;if(e.hasAttribute('data-html'))e.innerHTML=v;else e.textContent=v;});document.documentElement.lang=l==='uk'?'uk':l;document.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});try{localStorage.setItem('skh_l',l)}catch(e){}}
+function setL(l){var d=l==='en'?EN:T[l];document.querySelectorAll('[data-t]').forEach(function(e){var v=d[e.dataset.t];if(v==null)return;if(e.hasAttribute('data-html'))e.innerHTML=v;else e.textContent=v;});document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});try{localStorage.setItem('skh_l',l)}catch(e){}}
 document.querySelectorAll('[data-l]').forEach(function(b){b.addEventListener('click',function(){setL(b.dataset.l)})});
 var s=null;try{s=localStorage.getItem('skh_l')}catch(e){}if(!s){var n=(navigator.language||'').slice(0,2);s=n==='uk'?'uk':n==='ru'?'ru':'en'}if(s!=='en')setL(s);
-// header + pill
-var hdr=document.getElementById('hdr'),pill=document.getElementById('pill'),hero=document.getElementById('hero'),contact=document.getElementById('contact');
-function onS(){var y=window.scrollY,h=hero.offsetHeight;hdr.classList.toggle('solid',y>h-90);var c=contact.getBoundingClientRect();pill.classList.toggle('show',y>h*.7&&c.top>window.innerHeight*.6);}
-window.addEventListener('scroll',onS,{passive:true});onS();
-// menu
 var menu=document.getElementById('menu'),bg=document.getElementById('burger');
-function tm(o){menu.classList.toggle('open',o);menu.setAttribute('aria-hidden',o?'false':'true');bg.setAttribute('aria-expanded',o?'true':'false');document.body.style.overflow=o?'hidden':''}
+function tm(o){menu.classList.toggle('open',o);menu.setAttribute('aria-hidden',o?'false':'true');bg.setAttribute('aria-expanded',o?'true':'false');document.body.style.overflow=o?'hidden':'';if(o)document.getElementById('close').focus();else bg.focus()}
 bg.addEventListener('click',function(){tm(true)});document.getElementById('close').addEventListener('click',function(){tm(false)});menu.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){tm(false)})});
-// reveal
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv').forEach(function(e,i){e.style.transitionDelay=((i%3)*90)+'ms';io.observe(e)})}else{document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})}
-// form → WhatsApp
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open'))tm(false)});
 document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;if(!f.n.value.trim()||!f.p.value.trim()){(f.n.value.trim()?f.p:f.n).focus();return}var msg='Skrypka Homes\n'+f.n.value+'\n'+f.p.value+(f.m.value?'\n'+f.m.value:'');window.open('https://wa.me/34674283908?text='+encodeURIComponent(msg),'_blank','noopener')});
 </script>
 </body>
